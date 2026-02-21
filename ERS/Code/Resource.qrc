@@ -1,0 +1,48 @@
+<RCC>
+    <qresource prefix="/prefix1">
+        <file>Icon/clock.png</file>
+        <file>Icon/Drive.png</file>
+        <file>Icon/drive1.png</file>
+        <file>Icon/ethernet.png</file>
+        <file>Icon/file.png</file>
+        <file>Icon/Media.png</file>
+        <file>Icon/MIL1553.png</file>
+        <file>Icon/rs422.png</file>
+        <file>Icon/Apply_btn.png</file>
+        <file>Icon/search.png</file>
+        <file>Icon/airoplane.png</file>
+        <file>Icon/clear.png</file>
+        <file>Icon/save5.png</file>
+        <file>Icon/status.png</file>
+        <file>Icon/task.png</file>
+        <file>Icon/SSD.png</file>
+        <file>Icon/CartInfo.png</file>
+        <file>Icon/partition.png</file>
+        <file>Icon/openfile.png</file>
+        <file>Icon/delete.png</file>
+        <file>Icon/session2.png</file>
+        <file>Icon/health.png</file>
+        <file>Icon/LowerBound.png</file>
+        <file>Icon/StepDecrement.png</file>
+        <file>Icon/StepIncrement.png</file>
+        <file>Icon/UpperBound.png</file>
+        <file>Icon/Login.png</file>
+        <file>Icon/clear_1.png</file>
+        <file>Icon/Archive.png</file>
+        <file>Icon/zip.png</file>
+        <file>Icon/DataMng.png</file>
+        <file>Icon/Loading.png</file>
+        <file>Icon/unknown.png</file>
+        <file>Icon/goodGreen.png</file>
+        <file>Icon/caution.png</file>
+        <file>Icon/bad.png</file>
+        <file>Icon/pcm.png</file>
+        <file>Icon/msg.png</file>
+        <file>Icon/Bgnd.png</file>
+        <file>Icon/ada.png</file>
+        <file>Icon/arinc.png</file>
+        <file>Icon/default.png</file>
+        <file>Icon/SCT.ico</file>
+    </qresource>
+    <qresource prefix="/"/>
+</RCC>
