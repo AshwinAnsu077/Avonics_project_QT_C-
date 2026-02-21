@@ -1,0 +1,87 @@
+#include<iostream>
+using namespace std;
+
+class A{
+   
+   public:
+   A(){cout<<"const A ";}
+  virtual ~A(){cout<<"des A ";}
+};
+
+class B : public A{
+   
+   public:
+   B(){cout<<"const B ";}
+   ~B(){cout<<"des B ";}
+};
+
+class C : public B{
+   
+   public:
+   C(){cout<<"const C ";}
+   ~C(){cout<<"des C ";}
+};
+
+int main(){
+   A* obj= new C();
+   delete obj;
+   
+   return 0;
+}
+
+======================================================================
+In below one no need of virtual destructor:-
+class A {
+public:
+    ~A() {}
+};
+
+class B : public A {};
+
+class C : public B {};
+
+int main() {
+    C obj;   // Stack object
+}
+
+===============================================================
+
+Short Answer (First)
+
+👉 Yes, the destructor is called for each class
+👉 Even if you did NOT write a destructor in class B
+👉 The compiler generates one implicitly
+👉 Because A’s destructor is virtual, the entire destructor chain is executed
+
+Destructor order:
+
+~C() ← you wrote this
+~B() ← compiler-generated
+~A() ← you wrote this
+
+
+class A {
+public:
+    A(){ cout<<"const A "; }
+    virtual ~A(){ cout<<"des A "; }
+};
+
+class B : public A {
+public:
+    B(){ cout<<"const B "; }
+    // No destructor (no resources)
+};
+
+class C : public B {
+public:
+    C(){ cout<<"const C "; }
+    ~C(){ cout<<"des C "; }   // Only if C owns resources
+};
+
+int main(){
+A* a = new C();
+delete a;
+
+
+return 0;
+}
